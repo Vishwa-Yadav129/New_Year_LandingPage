@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1536">
+  <meta name="description" content="HELLO 2027 – A New Beginning. A joyful New Year 2027 landing page with a live countdown clock, Midnight in Ahmedabad fireworks, interactive Sky Lanterns, Resolutions, Keepsake Card, and Wish Jar.">
+  <title>HELLO 2027 — A New Beginning</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%230b1536'/%3E%3Cpath d='M20 5L22.5 17.5L35 20L22.5 22.5L20 35L17.5 22.5L5 20L17.5 17.5Z' fill='%23f2ca7d'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="is-ready">
+  <div class="starlight-veil" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       1. NAVIGATION BAR
+       ========================================================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#hero" class="brand" aria-label="Hello 2027 Home">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="26" height="26" fill="none">
+            <circle cx="20" cy="20" r="16.5" stroke="currentColor" stroke-width="1" opacity="0.7"/>
+            <path d="M20 4L22 18L36 20L22 22L20 36L18 22L4 20L18 18Z" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">HELLO <em>2027</em></span>
+          <span class="brand-sub">A New Beginning</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <a href="#midnight" class="nav-link" data-nav-link>Countdown</a>
+        <a href="#ahmedabad" class="nav-link" data-nav-link>Ahmedabad</a>
+        <a href="#sky-lanterns" class="nav-link nav-link--lantern" data-nav-link>🏮 Sky Lanterns</a>
+        <a href="#resolutions" class="nav-link" data-nav-link>Resolutions</a>
+        <a href="#keepsake" class="nav-link" data-nav-link>Keepsake</a>
+        <a href="#wish-jar" class="nav-link" data-nav-link>Wish Jar</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn sound-toggle" id="soundToggle" type="button" aria-pressed="false" aria-label="Toggle celebration chimes" title="Toggle chimes">
+          <svg class="icon-sound-off" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/>
+          </svg>
+          <svg class="icon-sound-on" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+          </svg>
+        </button>
+
+        <button class="btn-header-cta" id="headerCelebrateBtn" type="button">
+          <span class="btn-dot" aria-hidden="true"></span>
+          <span>Celebrate</span>
+        </button>
+
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="mobile-menu-backdrop"></div>
+    <div class="mobile-menu-panel">
+      <div class="mobile-menu-top">
+        <span class="mono-tag">Hello 2027 · Navigation</span>
+        <button class="mobile-close-btn" id="mobileCloseBtn" type="button">Close ✕</button>
+      </div>
+      <nav class="mobile-nav-list">
+        <a href="#hero" class="mobile-nav-link" data-mobile-link><span>01</span>Home</a>
+        <a href="#midnight" class="mobile-nav-link" data-mobile-link><span>02</span>Countdown Clock</a>
+        <a href="#ahmedabad" class="mobile-nav-link" data-mobile-link><span>03</span>Midnight in Ahmedabad</a>
+        <a href="#sky-lanterns" class="mobile-nav-link" data-mobile-link><span>04</span>Sky Lanterns</a>
+        <a href="#resolutions" class="mobile-nav-link" data-mobile-link><span>05</span>Resolutions</a>
+        <a href="#keepsake" class="mobile-nav-link" data-mobile-link><span>06</span>Keepsake Card</a>
+        <a href="#wish-jar" class="mobile-nav-link" data-mobile-link><span>07</span>Wish Jar</a>
+      </nav>
+      <div class="mobile-menu-footer">
+        <span class="mono-tag">Hello 2027 · A New Beginning</span>
+        <button class="btn btn-gold btn-sm" id="mobileCelebrateBtn" type="button">Celebrate ✦</button>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- =========================================================
+         2. HERO — NAVY SKY, GLOWING MOON, FIREWORKS & LIT SKYLINE
+         ========================================================= -->
+    <section class="hero" id="hero" aria-label="Hello 2027 Hero">
+      <img src="assets/images/hero-cityscape.png" alt="" class="hero-city-photo" aria-hidden="true">
+      <div class="hero-photo-vignette" aria-hidden="true"></div>
+      <div class="hero-moon" aria-hidden="true"></div>
+      <!-- 3 Warm Glowing Side Sky Lanterns on Front Page -->
+      <div class="hero-side-lanterns" aria-hidden="true">
+        <div class="hero-lantern hl-1">
+          <div class="hl-glow"></div>
+          <div class="hl-body"><span class="hl-flame"></span></div>
+          <span class="hl-label">Hope</span>
+        </div>
+        <div class="hero-lantern hl-2">
+          <div class="hl-glow"></div>
+          <div class="hl-body"><span class="hl-flame"></span></div>
+          <span class="hl-label">Joy</span>
+        </div>
+        <div class="hero-lantern hl-3">
+          <div class="hl-glow"></div>
+          <div class="hl-body"><span class="hl-flame"></span></div>
+          <span class="hl-label">Peace</span>
+        </div>
+      </div>
+      <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+
+      <div class="hero-content">
+        <p class="hero-eyebrow" data-hero-anim>
+          <span>✦</span>
+          <span>New Year Celebration &nbsp;·&nbsp; Edition 2027</span>
+          <span>✦</span>
+        </p>
+
+        <span class="hero-kicker" data-hero-anim>HELLO</span>
+        <h1 class="hero-year" aria-label="2027">
+          <span class="year-digit-wrap"><span class="year-digit" data-hero-digit>2</span></span>
+          <span class="year-digit-wrap"><span class="year-digit" data-hero-digit>0</span></span>
+          <span class="year-digit-wrap"><span class="year-digit" data-hero-digit>2</span></span>
+          <span class="year-digit-wrap year-digit-last">
+            <span class="year-digit year-digit-old" aria-hidden="true">6</span>
+            <span class="year-digit year-digit-new" data-hero-digit-last>7</span>
+          </span>
+        </h1>
+        <p class="hero-subtitle" data-hero-anim><em>A New Beginning</em></p>
+
+        <p class="hero-lead" data-hero-anim>
+          Turn the page to brighter mornings, louder laughter, and bold new dreams. Let's welcome 2027 with sparkling skies, warm wishes, and a heart full of excitement.
+        </p>
+
+        <div class="hero-ctas" data-hero-anim>
+          <a href="#midnight" class="btn btn-gold">
+            <span>Start the Countdown</span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <a href="#sky-lanterns" class="btn btn-lantern">
+            <span>🏮 Release Sky Lanterns</span>
+          </a>
+          <button type="button" class="btn btn-ghost" id="heroLaunchBtn">
+            <span>Launch Fireworks ✦</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="hero-bottom">
+        <a href="#midnight" class="scroll-cue">
+          <span class="mono-tag">Scroll to explore ↓</span>
+        </a>
+        <div class="hero-status">
+          <span class="status-pulse" aria-hidden="true"></span>
+          <span class="mono-tag" id="heroClockLive">COUNTDOWN TO 2027</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Joyful Marquee Strip -->
+    <div class="marquee-strip" aria-hidden="true">
+      <div class="marquee-track">
+        <span>HELLO 2027</span><span class="marquee-star">✦</span>
+        <span>A NEW BEGINNING</span><span class="marquee-star">✦</span>
+        <span>COUNTDOWN TO 2027</span><span class="marquee-star">✦</span>
+        <span>AHMEDABAD RIVERFRONT</span><span class="marquee-star">✦</span>
+        <span>SKY LANTERNS</span><span class="marquee-star">✦</span>
+        <span>KEEPSAKE CARD</span><span class="marquee-star">✦</span>
+        <span>WISH JAR</span><span class="marquee-star">✦</span>
+        <span>HELLO 2027</span><span class="marquee-star">✦</span>
+        <span>A NEW BEGINNING</span><span class="marquee-star">✦</span>
+        <span>COUNTDOWN TO 2027</span><span class="marquee-star">✦</span>
+        <span>AHMEDABAD RIVERFRONT</span><span class="marquee-star">✦</span>
+        <span>SKY LANTERNS</span><span class="marquee-star">✦</span>
+        <span>KEEPSAKE CARD</span><span class="marquee-star">✦</span>
+        <span>WISH JAR</span><span class="marquee-star">✦</span>
+      </div>
+    </div>
+
+    <!-- =========================================================
+         3. STRIKE OF MIDNIGHT — CLOCK & LIVE COUNTDOWN
+         ========================================================= -->
+    <section class="section countdown-section" id="midnight" aria-labelledby="midnightHeading">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <p class="section-eyebrow" data-reveal><span class="eyebrow-index">01</span> The Countdown Clock</p>
+            <h2 class="section-title" id="midnightHeading" data-reveal>
+              Counting down to <em>2027</em>
+            </h2>
+          </div>
+          <p class="section-copy section-header-aside" data-reveal>
+            Watch the golden hands glide toward twelve as every second brings a fresh chapter closer. Tap preview to see the 12:00 celebration strike right now!
+          </p>
+        </div>
+
+        <div class="midnight-banner" id="midnightBanner" hidden>
+          <span class="mono-tag">✦ THE CLOCK HAS STRUCK TWELVE ✦</span>
+          <h3>Happy New Year, <em>2027</em>!</h3>
+          <p>A bright new calendar begins now — wishing you laughter, courage, and wonderful surprises ahead.</p>
+        </div>
+
+        <div class="midnight-ornament-bar" data-reveal>
+          <span class="ornament-line"></span>
+          <span class="ornament-badge">✦ &nbsp; 2026 &nbsp;→&nbsp; 2027 &nbsp;·&nbsp; NEW YEAR EVE &nbsp; ✦</span>
+          <span class="ornament-line"></span>
+        </div>
+
+        <div class="midnight-layout">
+          <!-- Ornate Celestial Analog Clock -->
+          <div class="midnight-clock-panel" data-reveal>
+            <div class="clock-shell" id="clockShell">
+              <div class="clock-astrolabe-halo" aria-hidden="true"></div>
+              <div class="clock-ring-wave" aria-hidden="true"></div>
+              <svg class="midnight-clock-svg" id="midnightClockSvg" viewBox="0 0 380 380" aria-label="Strike of Midnight analog clock">
+                <defs>
+                  <linearGradient id="handGoldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="#fff8e3"/>
+                    <stop offset="100%" stop-color="#e3a74d"/>
+                  </linearGradient>
+                  <radialGradient id="dialGlow" cx="50%" cy="48%" r="50%">
+                    <stop offset="0%" stop-color="rgba(242,202,125,0.22)"/>
+                    <stop offset="70%" stop-color="rgba(12,32,78,0.1)"/>
+                    <stop offset="100%" stop-color="rgba(3,10,28,0)"/>
+                  </radialGradient>
+                </defs>
+                <circle cx="190" cy="190" r="182" fill="url(#dialGlow)" stroke="rgba(242,202,125,0.52)" stroke-width="2.2"/>
+                <circle cx="190" cy="190" r="168" fill="none" stroke="rgba(242,202,125,0.26)" stroke-width="1"/>
+                <circle cx="190" cy="190" r="146" fill="none" stroke="rgba(242,202,125,0.22)" stroke-width="1" stroke-dasharray="4 6"/>
+                <circle cx="190" cy="190" r="98" fill="none" stroke="rgba(130,190,255,0.16)" stroke-width="1"/>
+                <g id="clockRays"></g>
+                <g id="clockTicks"></g>
+                <g id="clockNumerals"></g>
+                <text x="190" y="236" text-anchor="middle" fill="#f5d182" font-family="Space Mono, monospace" font-size="11" letter-spacing="4">2027</text>
+                <text x="190" y="152" text-anchor="middle" fill="rgba(255,241,207,0.6)" font-family="Cormorant Garamond, serif" font-style="italic" font-size="15">New Year</text>
+                <!-- Hands -->
+                <line id="clockHour" x1="190" y1="202" x2="190" y2="112" stroke="#f5cb70" stroke-width="8.5" stroke-linecap="round"/>
+                <line id="clockMinute" x1="190" y1="204" x2="190" y2="70" stroke="#fff5dc" stroke-width="4.5" stroke-linecap="round"/>
+                <line id="clockSecond" x1="190" y1="214" x2="190" y2="54" stroke="#ff9f62" stroke-width="2.2" stroke-linecap="round"/>
+                <circle cx="190" cy="190" r="11" fill="#f2ca7d" stroke="#07132f" stroke-width="3"/>
+                <circle cx="190" cy="190" r="4" fill="#fffdf5"/>
+              </svg>
+            </div>
+            <div class="clock-caption">
+              <strong id="clockLiveLabel">-- : -- : --</strong>
+            </div>
+            <div class="clock-meta-chips">
+              <span class="clock-chip"><strong>AHMEDABAD</strong> · 23°N 72°E</span>
+              <span class="clock-chip"><strong>01 JAN 2027</strong> · 00:00</span>
+            </div>
+          </div>
+
+          <!-- Digital Countdown + Year Progress -->
+          <div class="countdown-right" data-reveal>
+            <div class="countdown-grid" role="timer" aria-live="polite">
+              <div class="time-card">
+                <span class="time-value" id="cdDays">00</span>
+                <span class="time-label">Days</span>
+              </div>
+              <div class="time-card">
+                <span class="time-value" id="cdHours">00</span>
+                <span class="time-label">Hours</span>
+              </div>
+              <div class="time-card">
+                <span class="time-value" id="cdMinutes">00</span>
+                <span class="time-label">Minutes</span>
+              </div>
+              <div class="time-card time-card--accent">
+                <span class="time-value" id="cdSeconds">00</span>
+                <span class="time-label">Seconds</span>
+              </div>
+            </div>
+
+            <div class="year-progress-panel">
+              <div class="year-progress-meta">
+                <div>
+                  <span class="mono-tag" id="timezoneLabel">TARGET: 01 JAN 2027 · 00:00</span>
+                  <p class="year-progress-detail" id="yearProgressDetail">Calculating hours left…</p>
+                </div>
+                <span class="year-progress-pct" id="yearProgressPct">99.9%</span>
+              </div>
+              <div class="year-progress-track">
+                <div class="year-progress-fill" id="yearProgressFill"></div>
+              </div>
+              <div class="countdown-actions">
+                <button type="button" class="btn btn-gold btn-sm" id="previewMidnightBtn">Preview 12:00 Strike ✦</button>
+                <button type="button" class="btn btn-outline btn-sm" id="copyCountdownBtn">Copy Countdown</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. MIDNIGHT IN AHMEDABAD — SABARMATI RIVERFRONT & FIREWORKS
+         (Inspired by User Reference Image 3)
+         ========================================================= -->
+    <section class="section ahmedabad-section" id="ahmedabad" aria-labelledby="ahdHeading">
+      <div class="ahmedabad-stage">
+        <img src="assets/images/ahmedabad-riverfront.png" alt="Sabarmati Riverfront and illuminated Atal Bridge at midnight in Ahmedabad" class="ahmedabad-bg-photo" aria-hidden="true">
+        <div class="ahmedabad-photo-shade" aria-hidden="true"></div>
+        <canvas class="ahmedabad-canvas" id="ahmedabadCanvas" aria-label="Interactive fireworks over Ahmedabad Sabarmati Riverfront"></canvas>
+
+        <div class="ahd-overlay-top">
+          <div class="container ahd-header-row">
+            <div>
+              <p class="section-eyebrow"><span class="eyebrow-index">02</span> Sabarmati Riverfront · Live Stage</p>
+              <h2 class="section-title" id="ahdHeading">Midnight in <em>Ahmedabad</em></h2>
+            </div>
+            <div class="fw-telemetry">
+              <div class="fw-stat">
+                <span class="mono-tag">BURSTS</span>
+                <strong id="fwBurstCount">0</strong>
+              </div>
+              <div class="fw-stat">
+                <span class="mono-tag">PALETTE</span>
+                <strong id="fwStyleLabel">Festive</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="ahd-center-caption" id="fireworksPrompt">
+          <h3>Happy New Year 2027</h3>
+          <p>Tap the sky above Atal Bridge &amp; Sabarmati Riverfront to celebrate</p>
+        </div>
+
+        <div class="ahd-controls-bar">
+          <div class="container fw-toolbar">
+            <div class="fw-styles" role="group" aria-label="Firework palette">
+              <button type="button" class="fw-chip is-active" data-fw-style="festive">Festive</button>
+              <button type="button" class="fw-chip" data-fw-style="gold">Royal Gold</button>
+              <button type="button" class="fw-chip" data-fw-style="violet">Violet Spark</button>
+              <button type="button" class="fw-chip" data-fw-style="coral">Coral Rose</button>
+              <button type="button" class="fw-chip" data-fw-style="teal">River Teal</button>
+            </div>
+            <div class="fw-actions">
+              <button type="button" class="btn btn-gold btn-sm" id="fwLaunchBtn">Launch Burst</button>
+              <button type="button" class="btn btn-lantern btn-sm" id="fwFinaleBtn">Grand Finale</button>
+              <button type="button" class="btn btn-outline btn-sm" id="fwAutoBtn" aria-pressed="true">Auto: ON</button>
+              <button type="button" class="btn btn-text" id="fwClearBtn">Clear</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. INTERACTIVE SKY LANTERNS (Built right into Landing Page!)
+         ========================================================= -->
+    <section class="lanterns-inline-section" id="sky-lanterns" aria-labelledby="lanternsHeading">
+      <canvas class="inline-lanterns-canvas" id="inlineLanternsCanvas" aria-label="Interactive floating sky lanterns canvas"></canvas>
+
+      <div class="inline-lanterns-hills" aria-hidden="true">
+        <svg viewBox="0 0 1440 190" preserveAspectRatio="none">
+          <path d="M0 98 Q220 34 480 96 T960 82 T1440 68 L1440 190 L0 190 Z" fill="#2c1d46" opacity="0.76"/>
+          <path d="M0 134 Q300 72 620 128 T1140 104 T1440 116 L1440 190 L0 190 Z" fill="#0d2049"/>
+        </svg>
+      </div>
+
+      <div class="container inline-lanterns-top">
+        <div class="inline-lanterns-header">
+          <div>
+            <p class="section-eyebrow"><span>🏮</span> Interactive Wishes</p>
+            <h2 class="section-title" id="lanternsHeading">Release a <em>Sky Lantern</em></h2>
+          </div>
+          <span class="lantern-counter-pill" id="inlineLanternCounter">0 RELEASED</span>
+        </div>
+        <p class="inline-lanterns-hint">Tap anywhere in the dusk sky or choose a glowing lantern below to send your wish rising.</p>
+      </div>
+
+      <div class="inline-lanterns-dock">
+        <div class="orb-row" role="group" aria-label="Release a themed lantern">
+          <button type="button" class="lantern-orb" data-wish-label="Health">
+            <span class="orb-icon" aria-hidden="true"></span>
+            <span class="orb-label">Health</span>
+          </button>
+          <button type="button" class="lantern-orb" data-wish-label="Joy">
+            <span class="orb-icon" aria-hidden="true"></span>
+            <span class="orb-label">Joy</span>
+          </button>
+          <button type="button" class="lantern-orb" data-wish-label="Peace">
+            <span class="orb-icon" aria-hidden="true"></span>
+            <span class="orb-label">Peace</span>
+          </button>
+          <button type="button" class="lantern-orb" data-wish-label="Growth">
+            <span class="orb-icon" aria-hidden="true"></span>
+            <span class="orb-label">Growth</span>
+          </button>
+          <button type="button" class="lantern-orb" data-wish-label="Love">
+            <span class="orb-icon" aria-hidden="true"></span>
+            <span class="orb-label">Love</span>
+          </button>
+          <button type="button" class="lantern-orb" data-wish-label="Success">
+            <span class="orb-icon" aria-hidden="true"></span>
+            <span class="orb-label">Success</span>
+          </button>
+        </div>
+
+        <form class="custom-lantern-form" id="customLanternForm">
+          <label for="customLanternInput" class="sr-only">Write your wish for the 2027 sky</label>
+          <input type="text" id="customLanternInput" placeholder="Write your wish for the 2027 sky…" maxlength="28" autocomplete="off">
+          <button type="submit">Release Lantern ✦</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. INTERACTIVE 2027 RESOLUTIONS
+         ========================================================= -->
+    <section class="section resolutions-section" id="resolutions" aria-labelledby="resolutionsHeading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow" data-reveal><span class="eyebrow-index">03</span> Your 2027 Manifesto</p>
+          <h2 class="section-title" id="resolutionsHeading" data-reveal>New Year <em>Resolutions</em></h2>
+          <p class="section-copy" data-reveal>
+            Turn excitement into gentle commitments. Check off goals as you go for a burst of golden confetti — saved automatically in your browser.
+          </p>
+        </div>
+
+        <div class="resolutions-layout">
+          <aside class="resolutions-summary" data-reveal>
+            <div class="progress-ring-card">
+              <div class="progress-ring-wrap">
+                <svg class="res-ring" viewBox="0 0 180 180" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="goldRingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#fff1cf"/>
+                      <stop offset="50%" stop-color="#f2ca7d"/>
+                      <stop offset="100%" stop-color="#e48f50"/>
+                    </linearGradient>
+                  </defs>
+                  <circle class="res-ring-track" cx="90" cy="90" r="76"/>
+                  <circle class="res-ring-fill" id="resRingFill" cx="90" cy="90" r="76"/>
+                </svg>
+                <div class="progress-ring-center">
+                  <span class="ring-pct" id="resPct">0%</span>
+                  <span class="mono-tag">COMPLETE</span>
+                </div>
+              </div>
+
+              <div class="res-stats-row">
+                <div><span class="res-stat-val" id="resDoneCount">0</span><span class="res-stat-lbl">Achieved</span></div>
+                <span class="res-stat-divider"></span>
+                <div><span class="res-stat-val" id="resTotalCount">0</span><span class="res-stat-lbl">Planned</span></div>
+                <span class="res-stat-divider"></span>
+                <div><span class="res-stat-val" id="resPriorityCount">0</span><span class="res-stat-lbl">Starred</span></div>
+              </div>
+              <p class="res-mood" id="resMood">Every joyful year begins with one honest promise.</p>
+              <div class="res-summary-actions">
+                <button type="button" class="btn btn-outline btn-sm" id="exportResBtn">Export .TXT</button>
+                <button type="button" class="btn btn-text" id="clearDoneResBtn">Clear completed</button>
+              </div>
+            </div>
+          </aside>
+
+          <div class="resolutions-board" data-reveal>
+            <form class="res-composer" id="resForm" novalidate>
+              <div class="res-input-row">
+                <label for="resInput" class="sr-only">New resolution</label>
+                <input type="text" id="resInput" class="luxury-input" placeholder="Write a joyful goal for 2027…" maxlength="120" autocomplete="off">
+                <select id="resCategory" class="luxury-select" aria-label="Category">
+                  <option value="craft">Craft</option>
+                  <option value="growth">Growth</option>
+                  <option value="health">Health</option>
+                  <option value="joy">Joy</option>
+                </select>
+                <button type="submit" class="btn btn-gold btn-sm">Add Goal</button>
+              </div>
+              <div class="res-presets">
+                <span class="mono-tag">QUICK ADD:</span>
+                <button type="button" class="preset-chip" data-preset="Build &amp; ship a dream creative website" data-preset-cat="craft">Ship a project</button>
+                <button type="button" class="preset-chip" data-preset="Read 12 books that spark joy" data-preset-cat="growth">Read 12 books</button>
+                <button type="button" class="preset-chip" data-preset="Morning Sabarmati walk or 5K run" data-preset-cat="health">Morning run</button>
+                <button type="button" class="preset-chip" data-preset="Celebrate more little wins with friends" data-preset-cat="joy">Little wins</button>
+              </div>
+            </form>
+
+            <div class="res-filter-tabs" role="tablist">
+              <button type="button" class="res-tab is-active" data-res-filter="all" role="tab">All</button>
+              <button type="button" class="res-tab" data-res-filter="craft" role="tab">Craft</button>
+              <button type="button" class="res-tab" data-res-filter="growth" role="tab">Growth</button>
+              <button type="button" class="res-tab" data-res-filter="health" role="tab">Health</button>
+              <button type="button" class="res-tab" data-res-filter="joy" role="tab">Joy</button>
+              <button type="button" class="res-tab" data-res-filter="starred" role="tab">★ Starred</button>
+            </div>
+            <ul class="res-list" id="resList" aria-live="polite"></ul>
+            <p class="res-empty" id="resEmpty" hidden>No resolutions in this view yet. Add one above!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. KEEPSAKE NEW YEAR CARD (Flippable Postal Heirloom!)
+         ========================================================= -->
+    <section class="section keepsake-section" id="keepsake" aria-labelledby="keepsakeHeading">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <p class="section-eyebrow" data-reveal><span class="eyebrow-index">04</span> Heirloom Postage Edition</p>
+            <h2 class="section-title" id="keepsakeHeading" data-reveal>Keepsake <em>New Year Card</em></h2>
+          </div>
+          <p class="section-copy section-header-aside" data-reveal>
+            Not a normal greeting card — a collectible, wax-sealed 2027 postal keepsake. Click the card to flip between front and dedication back, then download your high-resolution PNG!
+          </p>
+        </div>
+
+        <div class="keepsake-layout">
+          <div class="keepsake-controls" data-reveal>
+            <div class="form-row-2">
+              <div class="field">
+                <label for="cardRecipient">To (Recipient)</label>
+                <input type="text" id="cardRecipient" class="luxury-input" value="Dear Friend" maxlength="34">
+              </div>
+              <div class="field">
+                <label for="cardSender">From (Your Name)</label>
+                <input type="text" id="cardSender" class="luxury-input" value="Vishwa" maxlength="34">
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field">
+                <label for="cardMonogram">Wax Seal Stamp</label>
+                <input type="text" id="cardMonogram" class="luxury-input" value="2027" maxlength="4">
+              </div>
+              <div class="field">
+                <label for="cardDedication">Back Dedication Note</label>
+                <input type="text" id="cardDedication" class="luxury-input" value="Sent from Ahmedabad with warmth and best wishes for 2027." maxlength="90">
+              </div>
+            </div>
+
+            <div class="field">
+              <span class="field-label">Keepsake Edition</span>
+              <div class="theme-swatches">
+                <button type="button" class="theme-swatch is-active" data-card-theme="royal">
+                  <span class="swatch-dot swatch-royal"></span><span>Royal Navy</span>
+                </button>
+                <button type="button" class="theme-swatch" data-card-theme="parchment">
+                  <span class="swatch-dot swatch-parchment"></span><span>Ivory Parchment</span>
+                </button>
+                <button type="button" class="theme-swatch" data-card-theme="crimson">
+                  <span class="swatch-dot swatch-twilight"></span><span>Royal Crimson</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="field">
+              <div class="field-label-row">
+                <label for="cardMessage">Personal Message</label>
+                <button type="button" class="btn-inline-link" id="shuffleWishBtn">↻ Shuffle Wish</button>
+              </div>
+              <textarea id="cardMessage" class="luxury-textarea" rows="3" maxlength="240">May 2027 bring radiant health, joyful laughter, bold creativity, and warm evenings shared with the people you treasure most.</textarea>
+              <div class="char-counter"><span id="cardCharCount">0</span> / 240</div>
+            </div>
+
+            <div class="card-action-bar">
+              <button type="button" class="btn btn-gold" id="downloadCardBtn">Download Keepsake PNG</button>
+              <button type="button" class="btn btn-outline" id="flipCardBtn">Flip Card ↻</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="copyCardBtn">Copy</button>
+            </div>
+          </div>
+
+          <!-- 3D Flippable Keepsake Card -->
+          <div class="keepsake-stage" data-reveal>
+            <div class="keepsake-flip-scene">
+              <div class="keepsake-card theme-royal" id="keepsakeCard" title="Click to flip card">
+                <!-- FRONT -->
+                <div class="keepsake-face keepsake-front">
+                  <span class="ks-filigree ks-f-tl" aria-hidden="true"></span>
+                  <span class="ks-filigree ks-f-tr" aria-hidden="true"></span>
+                  <span class="ks-filigree ks-f-bl" aria-hidden="true"></span>
+                  <span class="ks-filigree ks-f-br" aria-hidden="true"></span>
+                  <div class="ks-frame" aria-hidden="true"></div>
+                  <div class="ks-top-row">
+                    <div class="ks-postmark">
+                      <span class="mono-tag">AHMEDABAD · 01 JAN 2027</span>
+                      <strong>New Year Keepsake</strong>
+                    </div>
+                    <div class="ks-stamp" aria-hidden="true">
+                      <span>AIR MAIL</span>
+                      <strong>2027</strong>
+                      <span>✦</span>
+                    </div>
+                  </div>
+
+                  <div class="ks-center">
+                    <p class="ks-recipient" id="ksRecipient">Dear Friend,</p>
+                    <span class="ks-divider-orn" aria-hidden="true"></span>
+                    <p class="ks-message" id="ksMessage">May 2027 bring radiant health, joyful laughter, bold creativity, and warm evenings shared with the people you treasure most.</p>
+                  </div>
+
+                  <div class="ks-bottom">
+                    <div class="ks-sign">
+                      <span>With Warmth,</span>
+                      <strong id="ksSender">Vishwa</strong>
+                    </div>
+                    <div class="ks-seal-wrap">
+                      <span class="ks-seal-ribbon" aria-hidden="true"></span>
+                      <div class="ks-wax-seal" id="ksWaxSeal">2027</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- BACK -->
+                <div class="keepsake-face keepsake-back">
+                  <div class="ks-frame" aria-hidden="true"></div>
+                  <span class="ks-back-seal" aria-hidden="true">✦</span>
+                  <h3 class="ks-back-title">Sealed With Gratitude</h3>
+                  <p class="ks-back-note" id="ksBackNote">Sent from Ahmedabad with warmth and best wishes for 2027.</p>
+                  <span class="mono-tag">AHMEDABAD · EDITION 2027</span>
+                </div>
+              </div>
+            </div>
+            <p class="mono-tag">CLICK THE CARD TO FLIP FRONT / BACK · EXPORTS 1600×1000 PNG</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. INTERACTIVE 2027 WISH JAR
+         ========================================================= -->
+    <section class="section wish-jar-section" id="wish-jar" aria-labelledby="wishJarHeading">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <p class="section-eyebrow" data-reveal><span class="eyebrow-index">05</span> Fold &amp; Save</p>
+            <h2 class="section-title" id="wishJarHeading" data-reveal>The 2027 <em>Wish Jar</em></h2>
+          </div>
+          <p class="section-copy section-header-aside" data-reveal>
+            Write your favorite hopes, pick a glowing paper star color, and drop them into the glass jar. Shake the jar anytime to pull out a surprise reminder!
+          </p>
+        </div>
+
+        <div class="wish-jar-layout">
+          <!-- Illustrated Glowing Glass Wish Jar -->
+          <div class="jar-visual-col" data-reveal>
+            <div class="jar-pedestal">
+              <div class="jar-ambient-glow" aria-hidden="true"></div>
+              <div class="wish-jar-wrap" id="wishJarWrap">
+                <div class="jar-lid"></div>
+                <div class="jar-neck"></div>
+                <div class="jar-body">
+                  <div class="jar-notes-pile" id="jarNotesPile"></div>
+                </div>
+              </div>
+            </div>
+            <span class="mono-tag" id="jarCountLabel">5 WISHES INSIDE</span>
+            <div class="jar-controls">
+              <button type="button" class="btn btn-gold btn-sm" id="jarShakeBtn">Shake &amp; Pick a Wish ✦</button>
+              <button type="button" class="btn btn-text" id="jarResetBtn">Reset jar</button>
+            </div>
+          </div>
+
+          <!-- Wish Jar Composer + Revealed Wish -->
+          <div class="jar-form-panel" data-reveal>
+            <form id="jarForm" novalidate style="display:flex;flex-direction:column;gap:16px;">
+              <div class="field">
+                <label for="jarWishInput">Your Secret or Favorite Wish for 2027</label>
+                <textarea id="jarWishInput" class="luxury-textarea" rows="3" maxlength="160" placeholder="e.g. Learn to play guitar, visit the mountains, finish my dream project…"></textarea>
+              </div>
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="jarFromInput">Your Name (optional)</label>
+                  <input type="text" id="jarFromInput" class="luxury-input" placeholder="e.g. Vishwa" maxlength="28">
+                </div>
+                <div class="field">
+                  <span class="field-label">Paper Star Color</span>
+                  <div class="color-swatches">
+                    <button type="button" class="color-chip is-active" data-jar-color="gold"><span class="c-dot c-gold"></span>Gold</button>
+                    <button type="button" class="color-chip" data-jar-color="rose"><span class="c-dot c-rose"></span>Rose</button>
+                    <button type="button" class="color-chip" data-jar-color="amber"><span class="c-dot c-amber"></span>Amber</button>
+                    <button type="button" class="color-chip" data-jar-color="sky"><span class="c-dot c-sky"></span>Sky</button>
+                  </div>
+                </div>
+              </div>
+              <div>
+                <button type="submit" class="btn btn-lantern">Fold &amp; Drop into Jar ✦</button>
+              </div>
+            </form>
+
+            <div class="picked-wish-card" id="pickedWishCard" hidden>
+              <span class="mono-tag">✦ PULLED FROM YOUR WISH JAR ✦</span>
+              <blockquote id="pickedWishText"></blockquote>
+              <span class="mono-tag" id="pickedWishFrom"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-watermark" aria-hidden="true">2027</div>
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div>
+          <a href="#hero" class="brand">
+            <span class="brand-emblem">
+              <svg viewBox="0 0 40 40" width="26" height="26" fill="none">
+                <circle cx="20" cy="20" r="16.5" stroke="currentColor" stroke-width="1" opacity="0.7"/>
+                <path d="M20 4L22 18L36 20L22 22L20 36L18 22L4 20L18 18Z" fill="currentColor"/>
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-title">HELLO <em>2027</em></span>
+              <span class="brand-sub">A New Beginning</span>
+            </span>
+          </a>
+          <p class="footer-desc">
+            Featuring the Strike of Midnight clock, Midnight in Ahmedabad fireworks, Sky Lanterns, New Year Resolutions, Keepsake Card, and the 2027 Wish Jar.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Sections</h4>
+          <ul>
+            <li><a href="#midnight">Countdown Clock</a></li>
+            <li><a href="#ahmedabad">Midnight in Ahmedabad</a></li>
+            <li><a href="#sky-lanterns">Sky Lanterns</a></li>
+            <li><a href="#resolutions">2027 Resolutions</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Interactive</h4>
+          <ul>
+            <li><a href="#keepsake">Keepsake Card</a></li>
+            <li><a href="#wish-jar">2027 Wish Jar</a></li>
+            <li><button type="button" class="footer-link-btn" id="footerCelebrateBtn">Launch Confetti</button></li>
+            <li><button type="button" class="footer-link-btn" id="footerResetDataBtn">Reset Saved Data</button></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">New Year 2027</h4>
+          <div class="competition-badge">
+            <strong>Hello 2027</strong>
+            <span>Midnight in Ahmedabad</span>
+            <span class="badge-year">01 JAN 2027 · 00:00</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="mono-tag">© 2026–2027 HELLO 2027 &nbsp;·&nbsp; DESIGNED &amp; BUILT BY <span class="credit-name">VISHWA YADAV</span></p>
+        <p class="mono-tag footer-clock" id="footerLiveClock">--:--:--</p>
+        <button type="button" class="back-to-top" id="backToTopBtn">Back to Top ↑</button>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js" defer></script>
+
+  <script src="js/fireworks.js" defer></script>
+  <script src="js/clock.js" defer></script>
+  <script src="js/keepsake-card.js" defer></script>
+  <script src="js/wish-jar.js" defer></script>
+  <script src="js/lanterns.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
